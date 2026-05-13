@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f1976560009862e3c6af2cc8de0ebcc, type: 3}
+  m_Name: Station_Base
+  m_EditorClassIdentifier:
+  stationName:
+  trackList:
+  - {fileID: 11400000, guid: a97261db2b03b5248b141ec5c1b90eaf, type: 2}
+  - {fileID: 11400000, guid: 4a8b2dae080527d45ad7573d0988da39, type: 2}
+  - {fileID: 11400000, guid: ece48172901c59541ad5ca258af7fc1c, type: 2}
+  - {fileID: 11400000, guid: 0e6c8a42776d443438880153139717fd, type: 2}
+  - {fileID: 11400000, guid: 371e08d08eae10942a54f906863b78b3, type: 2}
+  randomized: 1

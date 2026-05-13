@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: New Material
+  m_Shader: {fileID: 4800000, guid: 8591da7b07d54814e8aed099ac48d9ec, type: 3}
+  m_ValidKeywords:
+  - _METALLICTYPE_MAS
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 173f2f58c48effd4d9f51b4fe3e56fe8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _ColorMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: 3881f640951459e4780849c0d2299304, type: 3}
+        m_Scale: {x: 225, y: 50}
+        m_Offset: {x: 0, y: 0}
+      _MetallicGlossMap:
+        m_Texture: {fileID: 2800000, guid: 0bab4820f8044eb448529e980ae293cc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _ParallaxMap:
+        m_Texture: {fileID: 2800000, guid: 7ab847a7c4a1e68408554b15e7a08659, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      g_tBRDFMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      BRDFMAP: 0
+      VertexIllumination: 0
+      _AlphaCutoff: 0.5
+      _BakedMutiplier: 1
+      _BlendDst: 0
+      _BlendSrc: 1
+      _BumpScale: 1
+      _CastShadows: 1
+      _Cull: 2
+      _DetailNormalMapScale: 1
+      _Details: 0
+      _Emission: 0
+      _EmissionFalloff: 1
+      _EmitAlbedo: 0
+      _Glossiness: 1
+      _Metallic: 1
+      _MetallicType: 0
+      _NormalToOcclusion: 0
+      _Normals: 0
+      _OcclusionStrength: 1
+      _Parallax: -0.007
+      _ReceiveShadows: 1
+      _SSROff: 0
+      _SSRTemporalMul: 1
+      _SpecMod: 0
+      _SpecModTarget: 1
+      _Specmod: 0
+      _Surface: 0
+      _UseColorMask: 0
+      _UseDetail: 0
+      _UseOcclusion: 0
+      _VertexOcclusion: 0
+      _VertexTint: 0
+      _ZWrite: 1
+    m_Colors:
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _Color: {r: 1, g: 1, b: 1, a: 0}
+      _ColorShift1: {r: 1, g: 1, b: 1, a: 1}
+      _ColorShift2: {r: 1, g: 1, b: 1, a: 1}
+      _ColorShift3: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []

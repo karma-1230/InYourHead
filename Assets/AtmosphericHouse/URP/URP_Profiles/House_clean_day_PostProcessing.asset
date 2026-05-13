@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa87079695886be10917d318fb4763c4, type: 3}
+  m_Name: House_clean_day_PostProcessing
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 68cb6c67b1bc4954ea86f8bd13c2cd67, type: 2}
+  - {fileID: 11400000, guid: 67d8c8cd06465ee4da58146d6e302c0b, type: 2}
+  - {fileID: 11400000, guid: 222ab6c465939d245b30c1d1b1554b82, type: 2}
+  - {fileID: 11400000, guid: 35840f419f267ac4fb79481f6799a6f1, type: 2}
+  - {fileID: 11400000, guid: f4dadc5150b138e458af8267cb3bfa95, type: 2}
+  - {fileID: 11400000, guid: 538e2db5a4528ed4da792cbb2fdfc528, type: 2}
