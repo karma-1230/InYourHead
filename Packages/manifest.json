@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.unity.2d.sprite": "1.0.0",
     "com.unity.ai.navigation": "2.0.12",
     "com.unity.multiplayer.center": "1.0.1",
     "com.unity.render-pipelines.high-definition": "17.4.0",
